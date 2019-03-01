@@ -9,7 +9,7 @@
 7) Inside `streaming/` create a file called `build.sbt` with the content `libraryDependencies ++= Seq("org.apache.spark" % "spark-sql_2.12" % "2.4.0", "org.apache.spark" % "spark-sql-kafka-0-10_2.12" % "2.4.0", "org.apache.kafka" % "kafka-clients" % "2.1.1")` to build an application with Spark 2.4 and Kafka 2.1.1.
 8) Inside `streaming/` run the command `sbt eclipse` to export to Eclipse standard.
 9) Open the Eclipse downloaded in the step 1.
-10) Go to and select `File > Import > General > Existing Projects into Workspace` and press `Next`
+10) Go to `File > Import > General > Existing Projects into Workspace` and press `Next`
 11) In the opened tab, go to `Browse` and select the `streaming/` directory and select `Copy projects into workspace` in the section Options and press `Finish`.
 
 The two lines below need to be replaced in the code iata_discover.scala because is pointing to my own machine.
