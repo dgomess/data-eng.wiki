@@ -12,7 +12,7 @@
 10) Go to `File > Import > General > Existing Projects into Workspace` and press `Next`
 11) In the opened tab, go to `Browse` and select the `streaming/` directory and select `Copy projects into workspace` in the section Options and press `Finish`.
 
-The two lines below need to be replaced in the code iata_discover.scala because is pointing to my own machine.
+**The two lines below need to be replaced in the code iata_discover.scala because is pointing to my own machine.**
 
 `val dfairport = spark.read.option("header", "true").csv("/home/dgomes/optd-sample-20161201.csv.gz")` **(LINE 18)**
 
