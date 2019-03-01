@@ -14,6 +14,6 @@
 
 The two lines below need to be replaced in the code iata_discover.scala because is pointing to my own machine.
 
-`val dfairport = spark.read.option("header", "true").csv("/home/dgomes/optd-sample-20161201.csv.gz")` (LINE 18)
+`val dfairport = spark.read.option("header", "true").csv("/home/dgomes/optd-sample-20161201.csv.gz")` **(LINE 18)**
 
-`val streamingDataFrame = spark.readStream.schema(csvSchema).csv("/home/dgomes/inputs/")` (LINE 30)
+`val streamingDataFrame = spark.readStream.schema(csvSchema).csv("/home/dgomes/inputs/")` **(LINE 30)**
