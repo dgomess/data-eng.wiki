@@ -1,6 +1,4 @@
-**Check below how to setup the application in the Eclipse IDE using Ubuntu**
-
-The step by step below will show you how to download and configure the necessary tools (Scala IDE for Eclipse and SBT)
+**The step by step below will show you how to setup your environment with Eclipse and SBT.**
 
 1) Download Scala IDE for Eclipse in: `http://scala-ide.org/download/sdk.html`
 2) Download SBT and follow the steps in: `https://www.scala-sbt.org/1.0/docs/Installing-sbt-on-Linux.html`
@@ -13,3 +11,8 @@ The step by step below will show you how to download and configure the necessary
 9) Open the Eclipse downloaded in the step 1.
 10) Go to and select `File > Import > General > Existing Projects into Workspace` and press `Next`
 11) In the opened tab, go to `Browse` and select the `streaming/` directory and select `Copy projects into workspace` in the section Options and press `Finish`.
+
+The two lines below need to be replaced in the code iata_discover.scala because is pointing to my own machine.
+
+`val dfairport = spark.read.option("header", "true").csv("/home/dgomes/optd-sample-20161201.csv.gz")` (LINE 18)
+`val streamingDataFrame = spark.readStream.schema(csvSchema).csv("/home/dgomes/inputs/")` (LINE 30)
