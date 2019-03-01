@@ -14,6 +14,12 @@ The application is listening all the time the directory /home/dgomes/inputs thro
       `.start()`
       `.awaitTermination()`
 
+The input file format need to be like the sample_data file provided by TravelAudience GitHub. Here is a example
+
+`uuid,geoip_latitude,geoip_longitude` **(header)**
+
+`DDEFEBEA-98ED-49EB-A4E7-9D7BFDB7AA0B,-37.83330154418945,145.0500030517578` **(line)**
+
 **OBSERVATIONS**
 
 The dfairport is read from file, but in production mode, the best approach would be create a table and cache its content in memory to query it just once.
