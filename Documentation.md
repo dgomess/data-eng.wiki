@@ -1,4 +1,4 @@
-The main idea of this application is listening a directory, get the data inputted, process and send to stream. This app was developed using Spark Streaming.
+The main idea of this application is listening a directory, get the data inputted, process and send to stream. This app was developed using _Spark Streaming_.
 
 **HOW IT WORKS** 
 
